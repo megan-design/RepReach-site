@@ -30,8 +30,6 @@
     .club-card h3{font-family:'Playfair Display',serif;color:var(--white);font-size:1.35rem;margin-bottom:.9rem}
     .club-card hr{border:none;border-top:1px solid rgba(255,255,255,.12);margin:1.75rem 0}
     .club-card p{color:rgba(255,255,255,.6);font-size:.92rem;line-height:1.6;margin-bottom:1.1rem}
-    .appstore-badge{display:inline-block;line-height:0;border-radius:12px}
-    .appstore-badge img{height:56px;width:auto;display:block;outline:1px solid rgba(255,255,255,.4);outline-offset:-1px;border-radius:12px}
     .club-form{display:flex;flex-direction:column;gap:.75rem}
     .club-form input{width:100%;padding:.85rem 1.2rem;border-radius:10px;border:2px solid rgba(255,255,255,.12);background:rgba(255,255,255,.07);color:var(--white);font-family:'Source Sans 3',sans-serif;font-size:1rem;outline:none}
     .club-form input::placeholder{color:rgba(255,255,255,.35)}
@@ -39,6 +37,9 @@
     .club-form .btn{width:100%;justify-content:center}
     .club-note{font-size:.78rem;color:rgba(255,255,255,.35);text-align:center;margin:.25rem 0 0}
     @media(max-width:900px){.club-body{grid-template-columns:1fr;gap:2.5rem}}
+      .btn-download{font-size:1.15rem;font-weight:700;padding:1.05rem 2rem;box-shadow:0 6px 22px rgba(201,150,12,.35);gap:.65rem}
+    .btn-download:hover{box-shadow:0 10px 28px rgba(201,150,12,.45)}
+    .download-card .btn-download{width:100%;justify-content:center}
   </style>
 </head>
 <body>
@@ -90,7 +91,7 @@
     <div class="club-card">
       <p class="step">Step 1</p>
       <h3>Download RepReach</h3>
-      <a class="appstore-badge" href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" aria-label="Download RepReach on the App Store"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56" /></a>
+      <a class="btn btn-gold btn-download" href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Download free on the App Store</span></a>
       <hr />
       <p class="step">Step 2</p>
       <h3>Join the Founding Club</h3>
