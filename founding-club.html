@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Founding Club &mdash; RepReach</title>
+  <meta name="description" content="Join the RepReach Founding Club: help decide which bills, hearings and stories RepReach amplifies, and get a direct line to the founder." />
+  <link rel="canonical" href="https://repreach.app/founding-club.html" />
+  <meta name="apple-itunes-app" content="app-id=6758920572" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="shared.css" />
+  <style>
+    .club-hero{background:var(--navy);padding:5rem 5% 4rem;text-align:center}
+    .club-hero .label{display:inline-block;background:rgba(201,150,12,.15);border:1px solid rgba(201,150,12,.3);color:var(--gold);font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:20px;margin-bottom:1.25rem}
+    .club-hero h1{font-size:clamp(2rem,4vw,3rem);color:var(--white);line-height:1.2;margin-bottom:1rem}
+    .club-hero h1 em{font-style:italic;color:var(--gold)}
+    .club-hero p{max-width:640px;margin:0 auto;color:rgba(255,255,255,.72);font-size:1.1rem;line-height:1.7}
+    .club-body{max-width:1100px;margin:0 auto;padding:4.5rem 5%;display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:start}
+    .club-body h2{font-size:clamp(1.6rem,2.6vw,2.1rem);color:var(--navy);margin-bottom:1rem}
+    .club-body p{color:var(--text-mid);line-height:1.7;margin-bottom:1rem}
+    .perks{display:flex;flex-direction:column;gap:1rem;margin-top:1.5rem}
+    .perk{display:flex;gap:.8rem;align-items:flex-start}
+    .perk-icon{font-size:1.2rem;line-height:1.5}
+    .perk span{color:var(--text-dark);line-height:1.55}
+    .perk strong{color:var(--navy)}
+    .club-card{background:var(--navy);border-radius:var(--radius-lg);padding:2.25rem;box-shadow:var(--shadow-lg)}
+    .club-card .step{color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.5rem}
+    .club-card h3{font-family:'Playfair Display',serif;color:var(--white);font-size:1.35rem;margin-bottom:.9rem}
+    .club-card hr{border:none;border-top:1px solid rgba(255,255,255,.12);margin:1.75rem 0}
+    .club-card p{color:rgba(255,255,255,.6);font-size:.92rem;line-height:1.6;margin-bottom:1.1rem}
+    .appstore-badge{display:inline-block;line-height:0;border-radius:12px}
+    .appstore-badge img{height:56px;width:auto;display:block;outline:1px solid rgba(255,255,255,.4);outline-offset:-1px;border-radius:12px}
+    .club-form{display:flex;flex-direction:column;gap:.75rem}
+    .club-form input{width:100%;padding:.85rem 1.2rem;border-radius:10px;border:2px solid rgba(255,255,255,.12);background:rgba(255,255,255,.07);color:var(--white);font-family:'Source Sans 3',sans-serif;font-size:1rem;outline:none}
+    .club-form input::placeholder{color:rgba(255,255,255,.35)}
+    .club-form input:focus{border-color:var(--gold)}
+    .club-form .btn{width:100%;justify-content:center}
+    .club-note{font-size:.78rem;color:rgba(255,255,255,.35);text-align:center;margin:.25rem 0 0}
+    @media(max-width:900px){.club-body{grid-template-columns:1fr;gap:2.5rem}}
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="/" class="nav-logo">
+      <img src="repreach-logo.png" alt="RepReach logo" width="42" height="42" />
+      <span class="nav-logo-text">Rep<span>Reach</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#features">Features</a></li>
+      <li><a href="/#why-repreach">Why RepReach</a></li>
+      <li><a href="/issues">Issue Guides</a></li>
+      <li><a href="founding-club.html">Founding Club</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" class="nav-cta">Download the App</a></li>
+    </ul>
+    <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="/#features">Features</a>
+    <a href="/#why-repreach">Why RepReach</a>
+    <a href="/issues">Issue Guides</a>
+    <a href="founding-club.html">Founding Club</a>
+    <a href="support.html">Support</a>
+    <a href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" class="btn btn-gold" style="text-align:center;">Download on the App Store</a>
+  </div>
+
+  <section class="club-hero">
+    <span class="label">&#11088; Founding Club</span>
+    <h1>Help decide <em>what deserves to be heard.</em></h1>
+    <p>The Founding Club is a small group of RepReach users who help shape what the app puts in front of people.</p>
+  </section>
+
+  <section class="club-body">
+    <div>
+      <h2>What founding members do</h2>
+      <p>There are bills getting buried in committee, hearings that should be happening but aren&rsquo;t, and stories the headlines skipped while the news cycle moved on. Founding members can send those to us directly, and we look at every one.</p>
+      <div class="perks">
+        <div class="perk"><span class="perk-icon">&#128227;</span><span><strong>Suggest what we cover.</strong> Send in issues, actions and overlooked moments for priority review.</span></div>
+        <div class="perk"><span class="perk-icon">&#9889;</span><span><strong>First look at new features</strong> before they reach everyone else.</span></div>
+        <div class="perk"><span class="perk-icon">&#128172;</span><span><strong>Direct line to the founder.</strong> Reply to any Founding Club email and it reaches Megan personally.</span></div>
+      </div>
+    </div>
+
+    <div class="club-card">
+      <p class="step">Step 1</p>
+      <h3>Download RepReach</h3>
+      <a class="appstore-badge" href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" aria-label="Download RepReach on the App Store"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56" /></a>
+      <hr />
+      <p class="step">Step 2</p>
+      <h3>Join the Founding Club</h3>
+      <p>Add your email and we&rsquo;ll send you a welcome note from Megan.</p>
+      <form class="club-form" action="#" method="POST" onsubmit="handleForm(event,this)">
+        <input type="text" name="FIRSTNAME" placeholder="First name" autocomplete="given-name" />
+        <input type="email" name="EMAIL" placeholder="Email address" required autocomplete="email" />
+        <input type="hidden" name="email_address_check" value="" />
+        <input type="hidden" name="locale" value="en" />
+        <input type="hidden" name="html_type" value="simple" />
+        <button type="submit" class="btn btn-gold">Join the Founding Club &rarr;</button>
+        <p class="club-note">No spam. Unsubscribe anytime.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-bottom">
+        &copy; 2026 RealPeople LLC. RepReach&trade; is a trademark of RealPeople LLC.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('nav-mobile');
+      const btn = document.querySelector('.nav-hamburger');
+      const isOpen = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen);
+    }
+    function handleForm(e, form) {
+      e.preventDefault();
+      fetch('https://62c46991.sibforms.com/serve/MUIFAKWKHKoZZT-WsOdcHAH29gJWocBIPgBpSSlM_4Y-uDTRH5rcB0K7h-3ibzDF_9F8qmT8EFpiMU2NPWb7Eh5BlOxhAl6wZApZibh5v-AWLiRXBxcJc2iRq9wbwsyf_7xpzhyX6y6nhqskCS6sGlcnrcJa3eSuO8529c0KBBy4CJT9KlbwQMjHdtPQImqlXnJEoTitZbotm7ZwWA==', { method: 'POST', body: new FormData(form), mode: 'no-cors' }).catch(function(){});
+      form.innerHTML = '<p style="color:var(--gold);font-weight:600;text-align:center;padding:1rem 0">&#10003; You&rsquo;re in. Watch your inbox for a note from Megan.</p>';
+    }
+  </script>
+
+</body>
+</html>

@@ -4,10 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RepReach — Civic Engagement for the Rest of Us</title>
-  <meta name="description" content="Find your representatives, get personalized call and email scripts, and stay informed on the issues that matter. Join the RepReach Founding Club — first 100 members only." />
+  <meta name="description" content="Find your representatives, get personalized call and email scripts, and stay informed on the issues that matter. Now on the App Store." />
   <link rel="canonical" href="https://repreach.app/" />
+  <meta name="apple-itunes-app" content="app-id=6758920572" />
   <meta property="og:title" content="RepReach — Civic Engagement for the Rest of Us" />
-  <meta property="og:description" content="Find your representatives, get personalized scripts, and make your voice heard before the 2026 midterms. Join the Founding Club." />
+  <meta property="og:description" content="Find your representatives, get personalized scripts, and see what Congress and your state legislature are voting on. Now on the App Store." />
   <meta property="og:url" content="https://repreach.app/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://repreach.app/repreach-logo.png" />
@@ -15,11 +16,13 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "RepReach",
+    "name": "RepReach: Civics, Simplified",
     "operatingSystem": "iOS",
     "applicationCategory": "UtilitiesApplication",
     "description": "Find your representatives, get personalized call and email scripts, and stay informed on the issues that matter.",
     "url": "https://repreach.app",
+    "downloadUrl": "https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "publisher": { "@type": "Organization", "name": "RealPeople LLC", "url": "https://repreach.app" }
   }
   </script>
@@ -173,6 +176,25 @@
       .hero-form{flex-direction:column}
       .hero-form input[type=email]{min-width:unset}
     }
+  
+    .appstore-badge{display:inline-block;line-height:0;border-radius:12px;transition:transform .15s,opacity .15s}
+    .appstore-badge:hover{transform:translateY(-2px);opacity:.92}
+    .appstore-badge img{height:60px;width:auto;display:block}
+    .appstore-badge.on-dark img{outline:1px solid rgba(255,255,255,.4);outline-offset:-1px;border-radius:12px}
+    .appstore-badge.lg img{height:68px}
+    .hero-cta{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;margin-bottom:.9rem}
+    .download-section{padding:6rem 5%;background:var(--gold-pale2);border-top:1px solid var(--gold-pale);border-bottom:1px solid var(--gold-pale)}
+    .download-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+    .download-card{background:var(--navy);border-radius:var(--radius-lg);padding:2.5rem;box-shadow:var(--shadow-lg);text-align:center}
+    .download-card h3{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--white);margin-bottom:.5rem}
+    .download-card p{font-size:.92rem;color:rgba(255,255,255,.6);margin:1.25rem 0 0;line-height:1.6}
+    .club-band{padding:2.5rem 5%;background:var(--white);border-bottom:1px solid var(--gold-pale)}
+    .club-band-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+    .club-band-inner p{margin:0;color:var(--text-mid);font-size:1rem;line-height:1.6;max-width:720px}
+    .club-band-inner strong{color:var(--navy)}
+    .club-band-link{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+    .club-band-link:hover{color:var(--gold)}
+    @media(max-width:900px){.download-inner{grid-template-columns:1fr;gap:2.5rem}}
   </style>
 </head>
 <body>
@@ -186,8 +208,9 @@
       <li><a href="#features">Features</a></li>
       <li><a href="#why-repreach">Why RepReach</a></li>
       <li><a href="/issues">Issue Guides</a></li>
+      <li><a href="founding-club.html">Founding Club</a></li>
       <li><a href="support.html">Support</a></li>
-      <li><a href="#founding-club" class="nav-cta">Join Founding Club</a></li>
+      <li><a href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" class="nav-cta">Download the App</a></li>
     </ul>
     <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -198,27 +221,22 @@
     <a href="#features">Features</a>
     <a href="#why-repreach">Why RepReach</a>
     <a href="/issues">Issue Guides</a>
+    <a href="founding-club.html">Founding Club</a>
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms of Service</a>
-    <a href="#founding-club" class="btn btn-gold" style="text-align:center;">Join Founding Club</a>
+    <a href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" class="btn btn-gold" style="text-align:center;">Download on the App Store</a>
   </div>
 
   <section class="hero">
     <div class="hero-inner">
       <div class="hero-text">
-        <p class="hero-eyebrow">&#127381; Founding Club &mdash; First 100 Members Only</p>
+        <p class="hero-eyebrow">&#128241; Now on the App Store</p>
         <h1>Civic engagement for <em>the rest of us.</em></h1>
-        <p class="hero-sub">The 2026 midterms are coming. Your representatives need to hear from you &mdash; and RepReach makes it quick and simple. Join the Founding Club before we open to the public.</p>
+        <p class="hero-sub">Find your reps by ZIP, see what&rsquo;s actually moving on the issues you care about, and speak up in your own words.</p>
         <p class="hero-steps">tap &nbsp;&middot;&nbsp; script &nbsp;&middot;&nbsp; call &nbsp;&middot;&nbsp; done.</p>
-        <form class="hero-form" action="#" method="POST" onsubmit="handleForm(event,this)">
-          <input type="email" name="EMAIL" placeholder="Enter your email address" required autocomplete="email" />
-          <input type="hidden" name="email_address_check" value="" />
-          <input type="hidden" name="locale" value="en" />
-          <input type="hidden" name="html_type" value="simple" />
-          <button type="submit" class="btn btn-gold">Claim Your Spot &rarr;</button>
-        </form>
-        <p class="hero-note">&#128274; No spam, ever. Unsubscribe anytime.</p>
+        <div class="hero-cta"><a class="appstore-badge on-dark lg" href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" aria-label="Download RepReach on the App Store"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="180" height="60" /></a></div>
+        <p class="hero-note">Free to download on iPhone &middot; Premium $4.99/month &middot; No ads</p>
       </div>
       <div class="hero-visual">
         <div class="phone-frame" aria-hidden="true">
@@ -333,43 +351,31 @@
         <a class="issue-pill" href="/issues/contact-congress-immigration-enforcement">Immigration &amp; Due Process</a>
       </div>
       <div class="issues-cta">
-        <a href="#founding-club" class="btn btn-gold">Join to Get All Issues in the App &rarr;</a>
+        <a href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" class="btn btn-gold">Get All Issues in the App &rarr;</a>
         <a class="issues-cta-link" href="/issues">Browse free issue guides</a>
       </div>
     </div>
   </section>
 
-  <section class="founding-section" id="founding-club">
-    <div class="founding-inner">
+  <section class="download-section" id="download">
+    <div class="download-inner">
       <div class="founding-text">
-        <span class="founding-label">&#11088; Founding Club</span>
-        <h2>Help us amplify <em>what deserves to be heard.</em></h2>
-        <p>We&rsquo;re opening early access to the first 100 people who believe democracy-forward civic engagement needs a better tool. Founding members help shape what RepReach amplifies &mdash; and get the app the moment it launches.</p>
-        <p>There are bills getting buried in committee. Hearings that should be happening but aren&rsquo;t. Stories the headlines glossed over while the news cycle moved on. Founding Members have a direct line to submit what they think deserves attention &mdash; and we amplify what matters.</p>
-        <div class="founding-perks">
-          <div class="founding-perk"><span class="perk-icon">&#128227;</span><span><strong>Set the agenda.</strong> Submit issues, actions, and overlooked moments for priority review. Your causes, surfaced to users who are ready to act.</span></div>
-          <div class="founding-perk"><span class="perk-icon">&#9889;</span><span><strong>First access when the app launches</strong> &mdash; your download link before anyone else.</span></div>
-          <div class="founding-perk"><span class="perk-icon">&#127881;</span><span><strong>Founding member recognition</strong> in the app &mdash; your name among the first 100 who believed in this.</span></div>
-          <div class="founding-perk"><span class="perk-icon">&#128172;</span><span><strong>Direct line to the founder</strong> &mdash; reply to any email and it reaches Megan personally.</span></div>
-        </div>
+        <span class="founding-label">&#128241; Available now on iPhone</span>
+        <h2>Act on what matters. <em>Then get back to your life.</em></h2>
+        <p>RepReach finds who represents you in Congress and your state legislature, explains active bills and open federal comment periods in plain English, and helps you call or email in your own words.</p>
       </div>
-      <div class="founding-card">
-        <div class="founding-card-header">
-          <div class="spots-bar"><div class="spots-fill"></div></div>
-          <p class="spots-label">Limited to 100 founding members</p>
-        </div>
-        <h3>Claim Your Founding Club Spot</h3>
-        <p class="founding-card-sub">First 100 members. Join the waitlist and we&rsquo;ll be in touch the moment the app is ready.</p>
-        <form class="founding-form" action="#" method="POST" onsubmit="handleForm(event,this)">
-          <input type="text" name="FIRSTNAME" placeholder="First name" autocomplete="given-name" />
-          <input type="email" name="EMAIL" placeholder="Email address" required autocomplete="email" />
-          <input type="hidden" name="email_address_check" value="" />
-          <input type="hidden" name="locale" value="en" />
-          <input type="hidden" name="html_type" value="simple" />
-          <button type="submit" class="btn btn-gold">Claim Your Founding Club Spot &rarr;</button>
-          <p class="founding-form-note">No spam. Unsubscribe anytime.</p>
-        </form>
+      <div class="download-card">
+        <h3>Get RepReach</h3>
+        <a class="appstore-badge on-dark lg" href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" aria-label="Download RepReach on the App Store"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="180" height="60" /></a>
+        <p>Free to download &middot; Premium is $4.99/month, auto-renewing &middot; Cancel anytime in your Apple ID settings.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="club-band" aria-label="Founding Club">
+    <div class="club-band-inner">
+      <p><strong>&#11088; Founding Club.</strong> Help decide which bills, hearings and stories RepReach puts in front of people, and get a direct line to the founder.</p>
+      <a class="club-band-link" href="founding-club.html">Learn about the Founding Club &rarr;</a>
     </div>
   </section>
 
@@ -403,16 +409,9 @@
 
   <section class="cta-section">
     <div class="cta-inner">
-      <h2>100 spots. <em>This is your moment.</em></h2>
-      <p>The midterms won&rsquo;t wait. Join the Founding Club, help set the agenda, and be the first to use RepReach when it launches.</p>
-      <form class="cta-form" action="#" method="POST" onsubmit="handleForm(event,this)">
-        <input type="email" name="EMAIL" placeholder="Your email address" required autocomplete="email" />
-        <input type="hidden" name="email_address_check" value="" />
-        <input type="hidden" name="locale" value="en" />
-        <input type="hidden" name="html_type" value="simple" />
-        <button type="submit" class="btn btn-gold">Claim Your Founding Club Spot &rarr;</button>
-      </form>
-      <p class="cta-note">No spam &middot; Unsubscribe anytime</p>
+      <h2>Your reps are voting this week. <em>Know what&rsquo;s on the table.</em></h2>
+      <p>Find your reps, see what they&rsquo;re voting on, and speak up in under a minute.</p>
+      <a class="appstore-badge on-dark lg" href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572" aria-label="Download RepReach on the App Store"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="180" height="60" /></a>
     </div>
   </section>
 
@@ -427,6 +426,8 @@
           </div>
         </div>
         <nav class="footer-links" aria-label="Footer navigation">
+          <a href="https://apps.apple.com/us/app/repreach-civics-simplified/id6758920572">Download on the App Store</a>
+          <a href="founding-club.html">Founding Club</a>
           <a href="/issues">Issue Guides</a>
           <a href="support.html">Support</a>
           <a href="privacy.html">Privacy Policy</a>
