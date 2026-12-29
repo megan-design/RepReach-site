@@ -31,8 +31,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="shared.css" />
   <style>
-    .hero{background:var(--navy);padding:6rem 5% 5rem;position:relative;overflow:hidden}
-    .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(201,150,12,.08) 0%,transparent 60%);pointer-events:none}
+    .hero{background:
+      radial-gradient(ellipse 55% 75% at 76% 45%,rgba(92,152,235,.60) 0%,rgba(62,116,205,.28) 45%,transparent 75%),
+      radial-gradient(ellipse 60% 70% at 100% 100%,rgba(38,98,190,.55) 0%,transparent 70%),
+      linear-gradient(115deg,#0f1b36 0%,#17305f 42%,#234f97 75%,#2f68bd 100%);
+      padding:6rem 5% 5rem;position:relative;overflow:hidden}
     .hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
     .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(201,150,12,.15);border:1px solid rgba(201,150,12,.3);color:var(--gold);font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:20px;margin-bottom:1.5rem}
     .hero h1{font-size:clamp(2.2rem,4.5vw,3.5rem);color:var(--white);margin-bottom:1.25rem;line-height:1.15}
@@ -167,6 +170,7 @@
     @media(max-width:900px){
       .hero-inner,.founding-inner,.why-inner{grid-template-columns:1fr;gap:3rem}
       .hero-visual{order:-1}
+      .hero{background:radial-gradient(ellipse 95% 38% at 50% 24%,rgba(92,152,235,.60) 0%,rgba(62,116,205,.25) 50%,transparent 80%),linear-gradient(180deg,#234f97 0%,#1c3d78 48%,#0f1b36 100%)}
       .steps,.features-grid{grid-template-columns:1fr}
     }
     @media(max-width:600px){
